@@ -1,3 +1,7 @@
 
 /dist/
 /VO_SLAM/data/dataset_images/
+/VO_SLAM/data/data_object_label_2/
+/VO_SLAM/data/data_object_image_3/
+/VO_SLAM/data/data_object_image_2/
+/VO_SLAM/data/data_object_calib/
