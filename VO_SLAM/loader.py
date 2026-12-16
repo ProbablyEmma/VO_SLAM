@@ -15,10 +15,12 @@ class Loader:
         self.available_files = []
         self.config_data = config_data
         self.data_base_directory = data_base_directory
+        self.recording_length = 0
 
         # setup
         self._get_base_data_dir_()
         self._list_files_in_dataset_dir()
+        self._get_recording_length_()
 
 
     # BASE SETUP METHODS #
@@ -54,6 +56,9 @@ class Loader:
         else:
             img = cv2.imread(self.available_files[image_index])
         return img
+
+    def _get_recording_length_(self):
+        self.recording_length = len(self.available_files)
 
 
 
